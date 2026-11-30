@@ -1,12 +1,332 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Starjar</title><style>:root{--bg:#fffdf7;--fg:#1f1d2b;--muted:#5d5a6e;--line:#e7e2d4;--accent:#c27a00;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#16151d;--fg:#f1eee6;--muted:#b3afc2;--line:#34313f;--accent:#ffbf47;color-scheme:dark}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem 4rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .25rem}
-h2{font-size:1.2rem;margin:2.2rem 0 .5rem}a{color:var(--accent)}.meta{color:var(--muted);margin:0 0 2rem}
-.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.5rem .6rem;border-bottom:1px solid var(--line)}
-th{color:var(--muted);font-weight:600}nav{font-size:.95rem;margin-bottom:2rem}footer{margin-top:3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:1rem}</style></head><body><main><nav><a href="./">Starjar</a></nav>
-<h1>Starjar</h1>
-<p>A chore and reward app for families. No account, no server: everything stays on your family's devices.</p>
-<ul><li><a href="support/">Support</a></li><li><a href="privacy/">Privacy policy</a></li></ul>
-<footer>Starjar by VL Studio · <a href="mailto:starjar@vlstudio.dev">starjar@vlstudio.dev</a></footer></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starjar – family chores, stars and rewards. No account.</title>
+<meta name="description" content="Kids do chores, earn stars that fill their jar, and save them for gifts you choose. No account, no servers, no ads or tracking. Free on iPhone and iPad.">
+<link rel="canonical" href="https://starjar-app.vlstudio.dev/">
+<meta name="theme-color" content="#3D4AE0">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Starjar">
+<meta property="og:title" content="Starjar – family chores, no account">
+<meta property="og:description" content="Kids do chores, earn stars that fill their jar, and save them for gifts you choose. Everything stays on your family's own devices.">
+<meta property="og:url" content="https://starjar-app.vlstudio.dev/">
+<meta property="og:image" content="https://starjar-app.vlstudio.dev/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Starjar jar of stars and the words Starjar, family chores">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Starjar – family chores, no account">
+<meta name="twitter:description" content="Kids do chores, earn stars that fill their jar, and save them for gifts you choose. Everything stays on your family's own devices.">
+<meta name="twitter:image" content="https://starjar-app.vlstudio.dev/social-card.png">
+<link rel="preload" href="assets/fonts/baloo2-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z" fill="#FFC531" stroke="#1A1D3A" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M10 2h4"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1.5"/><path d="M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/><path d="M12 8v13"/><path d="M12 8S10.5 3 8 3.5 6.5 8 12 8zm0 0s1.5-5 4-4.5S17.5 8 12 8z"/></symbol>
+    <symbol id="i-plusminus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v8M3 8h8"/><path d="M14 17h7"/><path d="M19 4L5 20"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="6"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></symbol>
+    <symbol id="i-tap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+    <symbol id="i-jar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2.5" width="8" height="3" rx="1"/><path d="M7.5 5.5h9c0 1.5 2 2.2 2 4.5v9a2.5 2.5 0 0 1-2.5 2.5H8A2.5 2.5 0 0 1 5.5 19v-9c0-2.3 2-3 2-4.5z"/><path d="M12 11.5l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M4 4l16 16"/></symbol>
+    <symbol id="i-cloud-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10.5a4 4 0 0 0 .8-7.9A6 6 0 0 0 7.2 8.1 5 5 0 0 0 7 18z"/><path d="M3 3l18 18"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 3.9M6.6 6.6A17 17 0 0 0 2 12s4 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16.3a5 5 0 0 1 6 0"/><path d="M12 20h.01"/></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3M21 14v.01M14 21h.01M17.5 21H21v-3.5"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="hero on-blue">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Starjar home">
+        <img src="assets/brand/mark.svg" width="34" height="38" alt="">
+        <span>Starjar</span>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li class="opt"><a href="#how">How it works</a></li>
+          <li class="opt"><a href="#private">Privacy</a></li>
+          <li><a href="support/">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><svg aria-hidden="true"><use href="#i-star"/></svg>For iPhone and iPad · Free</p>
+      <h1>Do chores.<br><span class="gold">Fill your jar.</span></h1>
+      <p class="lede">Kids tick off chores, earn stars that fill their jar, and save them for gifts you choose. No account, no sign-up, and nothing leaves your family's own devices.</p>
+      <div class="cta">
+        <!-- When the app is live, replace this <p> with Apple's official, unmodified
+             "Download on the App Store" badge linking to https://apps.apple.com/app/id6839885650
+             (see README.md). -->
+        <p class="store">
+          <svg aria-hidden="true"><use href="#i-star"/></svg>
+          <span><small>Free for iPhone and iPad</small>Coming soon on the App Store</span>
+        </p>
+        <a class="more" href="#how">See how it works</a>
+      </div>
+      <ul class="facts" aria-label="At a glance">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No account</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No ads or tracking</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Works on home Wi-Fi</li>
+      </ul>
+    </div>
+    <div class="hero-phones">
+      <figure class="phone back">
+        <picture>
+          <source type="image/avif" srcset="assets/img/01-parent-today-300.avif 300w, assets/img/01-parent-today-600.avif 600w" sizes="256px">
+          <source type="image/webp" srcset="assets/img/01-parent-today-300.webp 300w, assets/img/01-parent-today-600.webp 600w" sizes="256px">
+          <img src="assets/img/01-parent-today-600.png" width="600" height="1304" alt="Starjar's Today screen for parents: Mia's Feed the cat and Leo's Tidy your room wait for a Yes or Not yet, above each kid's chores for the day." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="phone">
+        <picture>
+          <source type="image/avif" srcset="assets/img/02-kid-home-300.avif 300w, assets/img/02-kid-home-600.avif 600w" sizes="(min-width: 900px) 300px, 64vw">
+          <source type="image/webp" srcset="assets/img/02-kid-home-300.webp 300w, assets/img/02-kid-home-600.webp 600w" sizes="(min-width: 900px) 300px, 64vw">
+          <img src="assets/img/02-kid-home-600.png" width="600" height="1304" alt="Mia's home screen: 39 stars, saving for a new book with 21 more stars to go, and today's chores with big Done buttons." fetchpriority="high" decoding="async">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 class="section-title" id="how-title">Chores in, stars out</h2>
+      <p class="section-lede">Starjar turns everyday chores into stars your kids can save for things they want.</p>
+      <ol class="steps">
+        <li class="step">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>You set the chores</h3>
+          <p>Once, or on repeat, with a due time and how many stars each one is worth.</p>
+          <div class="shot">
+            <picture>
+              <source type="image/avif" srcset="assets/img/06-new-chore-300.avif 300w, assets/img/06-new-chore-600.avif 600w" sizes="250px">
+              <source type="image/webp" srcset="assets/img/06-new-chore-300.webp 300w, assets/img/06-new-chore-600.webp 600w" sizes="250px">
+              <img src="assets/img/06-new-chore-600.png" width="600" height="1304" alt="The New chore form: Practice piano for Leo, every day, due by 6:00 pm, worth 4 stars, with the parent checking before stars are given." loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </li>
+        <li class="step">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>Kids tap Done</h3>
+          <p>You get a notification and say yes, right from it. Stars drop into their jar with a little celebration.</p>
+          <div class="shot">
+            <picture>
+              <source type="image/avif" srcset="assets/img/04-kid-done-300.avif 300w, assets/img/04-kid-done-600.avif 600w" sizes="250px">
+              <source type="image/webp" srcset="assets/img/04-kid-done-300.webp 300w, assets/img/04-kid-done-600.webp 600w" sizes="250px">
+              <img src="assets/img/04-kid-done-600.png" width="600" height="1304" alt="A celebration screen: Nice work, Mia! Sent to Mom. Mom will take a look, then you get 4 stars." loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </li>
+        <li class="step">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>They save for a gift</h3>
+          <p>You fill the gift shelf and set the prices. When the jar has enough, they ask for it.</p>
+          <div class="shot">
+            <picture>
+              <source type="image/avif" srcset="assets/img/03-kid-shop-300.avif 300w, assets/img/03-kid-shop-600.avif 600w" sizes="250px">
+              <source type="image/webp" srcset="assets/img/03-kid-shop-300.webp 300w, assets/img/03-kid-shop-600.webp 600w" sizes="250px">
+              <img src="assets/img/03-kid-shop-600.png" width="600" height="1304" alt="The star shop: with 39 stars Mia can ask for ice cream for 10, extra screen time for 15, a trip to the park for 20 or movie night for 30." loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="parents" aria-labelledby="parents-title">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">For parents</p>
+        <h2 class="section-title" id="parents-title">Set it once. Say yes in a tap.</h2>
+        <ul class="list">
+          <li><span class="ic"><svg aria-hidden="true"><use href="#i-repeat"/></svg></span><p><strong>One-off or repeating chores</strong><span>Each with a due time and the stars it's worth.</span></p></li>
+          <li><span class="ic gold"><svg aria-hidden="true"><use href="#i-bell"/></svg></span><p><strong>Approve from the notification</strong><span>When a kid says a chore is done, check it and say yes, or let it count right away.</span></p></li>
+          <li><span class="ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></span><p><strong>Due times and timed chores</strong><span>Choose how many stars a late chore loses. Give a chore a time limit, and the kid sees a countdown on screen and on the Lock Screen.</span></p></li>
+          <li><span class="ic mint"><svg aria-hidden="true"><use href="#i-gift"/></svg></span><p><strong>A gift shelf you fill</strong><span>Screen time, a trip to the park, a toy: you pick the rewards and their star prices.</span></p></li>
+          <li><span class="ic gold"><svg aria-hidden="true"><use href="#i-plusminus"/></svg></span><p><strong>Bonus stars, or a few taken away</strong><span>With a note, so everyone knows why.</span></p></li>
+        </ul>
+      </div>
+      <div class="gallery">
+        <figure>
+          <div class="phone">
+            <picture>
+              <source type="image/avif" srcset="assets/img/01-parent-today-300.avif 300w, assets/img/01-parent-today-600.avif 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <source type="image/webp" srcset="assets/img/01-parent-today-300.webp 300w, assets/img/01-parent-today-600.webp 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <img src="assets/img/01-parent-today-600.png" width="600" height="1304" alt="Starjar's Today screen for parents: Mia's Feed the cat and Leo's Tidy your room wait for a Yes or Not yet, above each kid's chores for the day." loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <figcaption>See every kid's day at a glance</figcaption>
+        </figure>
+        <figure>
+          <div class="phone">
+            <picture>
+              <source type="image/avif" srcset="assets/img/05-gifts-300.avif 300w, assets/img/05-gifts-600.avif 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <source type="image/webp" srcset="assets/img/05-gifts-300.webp 300w, assets/img/05-gifts-600.webp 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <img src="assets/img/05-gifts-600.png" width="600" height="1304" alt="The gift pool a parent fills: ice cream, extra screen time, a trip to the park, movie night and a new book, each with a star price." loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <figcaption>Fill the gift shelf in seconds</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="kids" aria-labelledby="kids-title">
+    <div class="wrap split flip">
+      <div>
+        <p class="kicker">For kids</p>
+        <h2 class="section-title" id="kids-title">Big buttons. A buddy. A jar to fill.</h2>
+        <ul class="list">
+          <li><span class="ic gold"><svg aria-hidden="true"><use href="#i-smile"/></svg></span><p><strong>A buddy of their own</strong><span>With faces and moods, and big, friendly buttons.</span></p></li>
+          <li><span class="ic mint"><svg aria-hidden="true"><use href="#i-tap"/></svg></span><p><strong>Today's chores, then Done</strong><span>They see what's due, tap Done and watch the stars fill their jar, with happy sounds. You can turn sounds off on each device.</span></p></li>
+          <li><span class="ic"><svg aria-hidden="true"><use href="#i-jar"/></svg></span><p><strong>Saving up for something</strong><span>When there are enough stars, they ask for the gift.</span></p></li>
+        </ul>
+      </div>
+      <div class="gallery">
+        <figure>
+          <div class="phone">
+            <picture>
+              <source type="image/avif" srcset="assets/img/02-kid-home-300.avif 300w, assets/img/02-kid-home-600.avif 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <source type="image/webp" srcset="assets/img/02-kid-home-300.webp 300w, assets/img/02-kid-home-600.webp 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <img src="assets/img/02-kid-home-600.png" width="600" height="1304" alt="Mia's home screen: 39 stars, saving for a new book with 21 more stars to go, and today's chores with big Done buttons." loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <figcaption>Kids tap Done and fill their jar</figcaption>
+        </figure>
+        <figure>
+          <div class="phone">
+            <picture>
+              <source type="image/avif" srcset="assets/img/03-kid-shop-300.avif 300w, assets/img/03-kid-shop-600.avif 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <source type="image/webp" srcset="assets/img/03-kid-shop-300.webp 300w, assets/img/03-kid-shop-600.webp 600w" sizes="(min-width: 900px) 260px, 44vw">
+              <img src="assets/img/03-kid-shop-600.png" width="600" height="1304" alt="The star shop: with 39 stars Mia can ask for ice cream for 10, extra screen time for 15, a trip to the park for 20 or movie night for 30." loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <figcaption>Save stars for gifts you choose</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="private" class="private" aria-labelledby="private-title">
+    <div class="wrap">
+      <p class="kicker">Private by design</p>
+      <h2 class="section-title" id="private-title">Your family's data stays home</h2>
+      <p class="section-lede">Starjar has no servers. Chores, stars and photos live on your family's own iPhones and iPads, and move only between them, encrypted.</p>
+      <ul class="promises">
+        <li><svg aria-hidden="true"><use href="#i-person"/></svg><strong>No account</strong><span>No sign-up, no email, no password to forget.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-cloud-off"/></svg><strong>No servers</strong><span>Nothing is uploaded. There is no cloud copy to leak.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-eye-off"/></svg><strong>No ads, no tracking</strong><span>No analytics either, in the app or on this page.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-home"/></svg><strong>Synced at home</strong><span>Over your home Wi-Fi, or Bluetooth when devices are near each other.</span></li>
+      </ul>
+      <p class="note">The details are in the <a href="privacy/">privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section id="devices" aria-labelledby="devices-title">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">One family, any device</p>
+        <h2 class="section-title" id="devices-title">One iPad for everyone, or a phone each</h2>
+        <ul class="list">
+          <li><span class="ic"><svg aria-hidden="true"><use href="#i-tablet"/></svg></span><p><strong>Share one iPad</strong><span>Parents and kids each get their own profile.</span></p></li>
+          <li><span class="ic gold"><svg aria-hidden="true"><use href="#i-lock"/></svg></span><p><strong>Parent profiles have a PIN</strong><span>So the gift shelf and the stars stay in grown-up hands.</span></p></li>
+          <li><span class="ic mint"><svg aria-hidden="true"><use href="#i-qr"/></svg></span><p><strong>Add a device in a minute</strong><span>Scan a code or match three pictures, and it joins the family.</span></p></li>
+          <li><span class="ic"><svg aria-hidden="true"><use href="#i-wifi"/></svg></span><p><strong>Stays in sync on its own</strong><span>Over your home Wi-Fi, or Bluetooth when they're close.</span></p></li>
+        </ul>
+      </div>
+      <figure class="devices-shot">
+        <div class="tablet">
+          <picture>
+            <source type="image/avif" srcset="assets/img/ipad-01-parent-today-480.avif 480w, assets/img/ipad-01-parent-today-960.avif 960w" sizes="(min-width: 900px) 520px, 90vw">
+            <source type="image/webp" srcset="assets/img/ipad-01-parent-today-480.webp 480w, assets/img/ipad-01-parent-today-960.webp 960w" sizes="(min-width: 900px) 520px, 90vw">
+            <img src="assets/img/ipad-01-parent-today-960.png" width="960" height="1280" alt="Starjar on iPad: the parent's Today screen with a sidebar, each kid's chores for the day, and two chores waiting for a Yes or Not yet." loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <p class="kicker">Questions</p>
+      <h2 class="section-title" id="faq-title">Good to know</h2>
+      <div class="faq">
+        <details>
+          <summary>How much does it cost?</summary>
+          <p>Starjar is free on iPhone and iPad. There are no ads.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. There is no sign-up and no Starjar account. One family's devices find each other and stay in sync over your home Wi-Fi, or over Bluetooth when they are near each other.</p>
+        </details>
+        <details>
+          <summary>Where is my family's data?</summary>
+          <p>Only on your family's own devices, encrypted between them. Starjar has no servers and sends nothing to us. Read the <a href="privacy/">privacy policy</a>.</p>
+        </details>
+        <details>
+          <summary>Where can I get it?</summary>
+          <p>On the App Store for iPhone and iPad, in 173 countries and regions. It isn't offered in France or mainland China. Version 1.0.1 is with Apple for review, so it may not be live in your store just yet.</p>
+        </details>
+        <details>
+          <summary>Something isn't working</summary>
+          <p>The <a href="support/">support page</a> covers syncing, adding a device and a forgotten PIN. Or email <a href="mailto:starjar@vlstudio.dev">starjar@vlstudio.dev</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="final-title">
+    <div class="wrap">
+      <div class="card">
+        <picture>
+          <source type="image/webp" srcset="assets/brand/app-icon-192.webp">
+          <img src="assets/brand/app-icon-192.png" width="96" height="96" alt="Starjar app icon" loading="lazy" decoding="async">
+        </picture>
+        <h2 id="final-title">Turn chores into stars</h2>
+        <p>Kids see what's due, tap Done, and save up for rewards you choose. Everything stays on your family's own devices.</p>
+        <p class="store">
+          <svg aria-hidden="true"><use href="#i-star"/></svg>
+          <span><small>Free for iPhone and iPad</small>Coming soon on the App Store</span>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="who"><img src="assets/brand/mark.svg" width="26" height="29" alt="">Starjar by VL Studio</p>
+    <ul>
+      <li><a href="privacy/">Privacy policy</a></li>
+      <li><a href="support/">Support</a></li>
+      <li><a href="press/">Press kit</a></li>
+      <li><a href="mailto:starjar@vlstudio.dev">starjar@vlstudio.dev</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
