@@ -79,6 +79,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 img, svg { display: block; max-width: 100%; }
+.sprite { position: absolute; }
 img { height: auto; }
 a { color: var(--link); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 3px; }
