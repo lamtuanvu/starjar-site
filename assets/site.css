@@ -161,6 +161,12 @@ a.store:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--star-700)
 }
 .phone img, .phone picture { border-radius: 31px; width: 100%; aspect-ratio: 1320 / 2868; }
 .hero-phones .phone { margin-bottom: -96px; }
+.phone video { display: block; width: 100%; height: auto; aspect-ratio: 1320 / 2868; border-radius: 31px; background: #05060f; }
+.launch .still { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .launch video { display: none; }
+  .launch .still { display: block; }
+}
 .hero-phones .back { display: none; }
 @media (min-width: 900px) {
   .hero-grid { grid-template-columns: minmax(0, 1fr) auto; column-gap: 48px; align-items: center; padding-top: 24px; }

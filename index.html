@@ -27,6 +27,7 @@
 <meta name="twitter:image" content="https://starjar-app.vlstudio.dev/social-card.png">
 <link rel="preload" href="assets/fonts/baloo2-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/video/launch-poster-600.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -100,11 +101,14 @@
           <img src="assets/img/01-parent-today-600.png" width="600" height="1304" alt="Starjar's Today screen for parents: Mia's Feed the cat and Leo's Tidy your room wait for a Yes or Not yet, above each kid's chores for the day." loading="lazy" decoding="async">
         </picture>
       </figure>
-      <figure class="phone">
-        <picture>
-          <source type="image/avif" srcset="assets/img/02-kid-home-300.avif 300w, assets/img/02-kid-home-600.avif 600w" sizes="(min-width: 900px) 300px, 64vw">
-          <source type="image/webp" srcset="assets/img/02-kid-home-300.webp 300w, assets/img/02-kid-home-600.webp 600w" sizes="(min-width: 900px) 300px, 64vw">
-          <img src="assets/img/02-kid-home-600.png" width="600" height="1304" alt="Mia's home screen: 39 stars, saving for a new book with 21 more stars to go, and today's chores with big Done buttons." fetchpriority="high" decoding="async">
+      <!-- Launch clip: muted, plays once (about 3 s of motion) and stays on its
+           last frame. With reduced motion, a still of that frame shows instead. -->
+      <figure class="phone launch">
+        <video src="assets/video/launch-600.mp4" width="600" height="1304" poster="assets/video/launch-poster-600.webp" autoplay muted playsinline preload="auto" aria-label="Now available: Starjar, Family Chores. The app icon fills with stars, above a Download on the App Store badge."></video>
+        <picture class="still">
+          <source type="image/avif" srcset="assets/video/launch-poster-300.avif 300w, assets/video/launch-poster-600.avif 600w" sizes="(min-width: 900px) 300px, 64vw">
+          <source type="image/webp" srcset="assets/video/launch-poster-300.webp 300w, assets/video/launch-poster-600.webp 600w" sizes="(min-width: 900px) 300px, 64vw">
+          <img src="assets/video/launch-poster-600.png" width="600" height="1304" alt="Now available: Starjar, Family Chores. The Starjar app icon, a jar of stars, above a Download on the App Store badge." loading="lazy" decoding="async">
         </picture>
       </figure>
     </div>
