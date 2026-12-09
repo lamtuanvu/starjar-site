@@ -36,11 +36,18 @@ python3 -m venv /tmp/sj && /tmp/sj/bin/pip install fonttools brotli pillow
 /tmp/sj/bin/python tools/build.py <path-to-starjar-checkout> /tmp/shots
 ```
 
-## When the app is live on the App Store
+## App Store badge
 
-The page says "Coming soon on the App Store" in two places (`<p class="store">`
-in `index.html`) because the listing isn't live yet. Once
-https://apps.apple.com/app/id6839885650 opens, replace each with Apple's official
-"Download on the App Store" badge, unmodified, linking to that URL. Download the
-badge from Apple's marketing resources (https://developer.apple.com/app-store/marketing/guidelines/),
-follow those guidelines for minimum size and clear space, and self-host the SVG in `assets/`.
+Both store links (hero and closing card) use Apple's official "Download on the
+App Store" badge, self-hosted unmodified as `assets/app-store-badge.svg` (black,
+US-UK English, from https://tools.applemediaservices.com), linking to
+https://apps.apple.com/app/id6839885650. Follow Apple's marketing guidelines
+(https://developer.apple.com/app-store/marketing/guidelines/): at least 40 px
+tall on screen, clear space of a quarter of its height, no recolouring.
+
+## Launch clip
+
+The hero's front phone is the iOS launch clip, `assets/video/launch-600.mp4`:
+H.264, 600x1304 (cropped to the phone screen), muted, played once. The posters
+`assets/video/launch-poster-*` are its last frame; with reduced motion the page
+shows them instead of the video.
